@@ -22,10 +22,8 @@ $ node -v
 $ npm -v
 ~~~
 
-# 6. download APM
-https://github.com/sclab-io/sclab-apm/archive/refs/heads/main.zip
+# 6. download centos-7-sclab-apm.zip
 
-# 7. upload to server, unzip file
+# 7. unzip
 
-# 8. Continue next step
-https://github.com/sclab-io/sclab-apm#4-create-env
+# 8. update .env file
