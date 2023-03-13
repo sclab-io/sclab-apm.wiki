@@ -33,14 +33,10 @@ $ npm -v
 
 # 7. upload and extarct-file
 ~~~bash
-mkdir /home/sclab-apm
-cd /home/sclab-apm
-cp centos-7-sclab-apm.tar /home/sclab-apm
-cd /home/sclab-apm
 tar xvf centos-7-sclab-apm.tar
 ~~~
 
-# 8. create .env file
+# 8. update .env file
 ~~~bash
 $ vi .env
 
