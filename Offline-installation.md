@@ -4,7 +4,10 @@ Offline installation
 # 1. download nodejs
 https://nodejs.org/dist/v16.14.0/node-v16.14.0-linux-x64.tar.xz
 
-# 2. upload zip file to server, unzip file
+# 2. upload file to server, extract file
+~~~bash
+tar xvf node-v16.14.0-linux-x64.tar.xz
+~~~
 
 # 3. Set the system environment variable for Node.js
 ~~~bash
@@ -22,9 +25,16 @@ $ node -v
 $ npm -v
 ~~~
 
-# 6. download centos-7-sclab-apm.zip
+# 6. download centos-7-sclab-apm.tar
 
-# 7. unzip
+# 7. upload and extarct-file
+~~~bash
+mkdir /home/sclab-apm
+cd /home/sclab-apm
+cp centos-7-sclab-apm.tar /home/sclab-apm
+cd /home/sclab-apm
+tar xvf centos-7-sclab-apm.tar
+~~~
 
 # 8. create .env file
 ~~~bash
