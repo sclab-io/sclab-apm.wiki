@@ -26,4 +26,20 @@ $ npm -v
 
 # 7. unzip
 
-# 8. update .env file
+# 8. create .env file
+~~~bash
+$ vi .env
+
+INTERVAL_MS=1000
+APM_MQTT_TOPIC=topic
+APM_MQTT_HOST=host
+APM_MQTT_CLIENT_ID=clientid
+APM_MQTT_ID=id
+APM_MQTT_PASSWORD=password
+# FILE_SYSTEM=/dev/disk2s2,/dev/disk1s3
+~~~
+
+# 9. Start
+~~~bash
+./run.sh
+~~~
