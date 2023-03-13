@@ -30,6 +30,7 @@ $ npm -v
 ~~~
 
 # 6. download centos-7-sclab-apm.tar
+https://github.com/sclab-io/sclab-apm/releases/tag/sclab-apm-0.0.1
 
 # 7. upload and extarct-file
 ~~~bash
