@@ -7,17 +7,21 @@ https://nodejs.org/dist/v16.14.0/node-v16.14.0-linux-x64.tar.xz
 # 2. upload file to server, extract file
 ~~~bash
 tar xvf node-v16.14.0-linux-x64.tar.xz
+mv node-v16.14.0-linux-x64 /opt
 ~~~
 
 # 3. Set the system environment variable for Node.js
 ~~~bash
-$ vi /etc/profile.d
+$ vi /etc/profile.d/nodejs.sh
 
 #!/bin/sh
-export PATH=/opt/node-v12.16.2-linux-s390x/bin:$PATH
+export PATH=/opt/node-v16.14.0-linux-x64/bin:$PATH
 ~~~
 
 # 4. Restart your terminal or access session to make the environment variable effective.
+~~~bash
+source /etc/profile.d/nodejs.sh
+~~~
 
 # 5. Verify the installation with the following commands
 ~~~bash
